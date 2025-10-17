@@ -20,40 +20,24 @@
 
   <!-- App Shell -->
   <div id="app" style="display:none;">
-    <!-- Sidebar Navigation -->
     <aside class="sidebar">
       <img src="/icons/icon-512.png" alt="Logo" class="sidebar-logo">
       <nav>
         <button class="nav-btn active" data-target="home">Inicio</button>
         <button class="nav-btn" data-target="quiz">Quiz</button>
+        <button class="nav-btn" data-target="offline">Actividades</button>
         <button class="nav-btn" data-target="about">Acerca</button>
       </nav>
     </aside>
 
-    <!-- Main Content -->
     <main class="main-content">
-      <!-- Home Screen -->
+      <!-- Home -->
       <div class="screen" id="home">
         <h1>Bienvenido a Mi PWA Educativa</h1>
         <p>Aprende de forma interactiva, rápida y offline.</p>
-
-        <div class="card-container">
-          <div class="card">
-            <h3>⚡ Rápida</h3>
-            <p>Carga instantánea gracias a App Shell y cache.</p>
-          </div>
-          <div class="card">
-            <h3>📱 Instalable</h3>
-            <p>Agrega esta PWA a tu dispositivo y úsala offline.</p>
-          </div>
-          <div class="card">
-            <h3>🔒 Segura</h3>
-            <p>Servicio de cache seguro, sin perder datos.</p>
-          </div>
-        </div>
       </div>
 
-      <!-- Quiz Screen -->
+      <!-- Quiz -->
       <div class="screen" id="quiz" style="display:none;">
         <h1>Mini Quiz Interactivo</h1>
         <div class="quiz-card">
@@ -65,7 +49,19 @@
         </div>
       </div>
 
-      <!-- About Screen -->
+      <!-- Actividades Offline -->
+      <div class="screen" id="offline" style="display:none;">
+        <h1>Actividades Offline</h1>
+        <p id="status"></p>
+        <form id="activityForm" class="activity-form">
+          <input type="text" id="title" placeholder="Título">
+          <textarea id="description" placeholder="Descripción"></textarea>
+          <button type="submit">Guardar Actividad</button>
+        </form>
+        <ul id="activityList"></ul>
+      </div>
+
+      <!-- About -->
       <div class="screen" id="about" style="display:none;">
         <h1>Acerca de esta PWA</h1>
         <p>Esta aplicación educativa utiliza las mejores prácticas de PWA:</p>
@@ -78,6 +74,6 @@
     </main>
   </div>
 
-<script type="module" src="/main.js"></script>
+  <script type="module" src="/main.js"></script>
 </body>
 </html>
